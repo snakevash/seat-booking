@@ -1,0 +1,22 @@
+{
+	"name": "seat-booking",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"cf-typegen": "wrangler types",
+		"clean": "rm -rf .wrangler/state && echo '本地 Wrangler 状态已清空！'",
+		"clean:all": "rm -rf .wrangler && echo 'Wrangler 缓存与状态已彻底重置！'"
+	},
+	"devDependencies": {
+		"@types/node": "^25.3.5",
+		"drizzle-kit": "^0.31.9",
+		"typescript": "^5.5.2",
+		"wrangler": "^4.71.0"
+	},
+	"dependencies": {
+		"drizzle-orm": "^0.45.1"
+	}
+}
